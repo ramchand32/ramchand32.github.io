@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>M. Tulasiramchand | Engineering Manager & Cloud Architect</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Engineering Manager & Cloud Architect specializing in IT Transformation, Cloud, AI/ML and Vendor Strategy. Open to senior leadership roles in reputed organizations."
+    />
+    <style>
+      :root {
+        /* Light, professional palette (blue + gray) */
+        --bg: #f5f7fb; /* page background */
+        --bg-alt: #ffffff; /* cards, header */
+        --accent: #2563eb; /* primary blue */
+        --accent-soft: rgba(37, 99, 235, 0.1);
+        --text: #111827; /* main text */
+        --muted: #6b7280; /* muted text */
+        --border: #e5e7eb; /* light borders */
+        --card-bg: #ffffff;
+        --danger: #b91c1c;
+        --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        --max-width: 1120px;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: var(--font-main);
+        background: radial-gradient(
+            circle at top left,
+            #e0ecff 0,
+            transparent 55%
+          ),
+          var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .page {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.9);
+        border-bottom: 1px solid rgba(209, 213, 219, 0.9);
+      }
+
+      .nav {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        padding: 0.85rem 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+
+      .nav-left {
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+      }
+
+      .logo-circle {
+        width: 34px;
+        height: 34px;
+        border-radius: 999px;
+        background: radial-gradient(circle at 30% 20%, #60a5fa, #1d4ed8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 0.95rem;
+        color: white;
+        box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4);
+      }
+
+      .nav-title {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .nav-title span:first-child {
+        font-weight: 600;
+        letter-spacing: 0.03em;
+        font-size: 0.9rem;
+      }
+
+      .nav-title span:last-child {
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 1.5rem;
+        font-size: 0.9rem;
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        padding-bottom: 0.15rem;
+        border-bottom: 2px solid transparent;
+      }
+      .nav-links a:hover {
+        color: var(--text);
+        border-bottom-color: var(--accent-soft);
+      }
+
+      .nav-cta {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 0.85rem;
+      }
+
+      .nav-cta .availability {
+        padding: 0.15rem 0.6rem;
+        border-radius: 999px;
+        border: 1px solid rgba(22, 163, 74, 0.3);
+        color: #166534;
+        background: rgba(187, 247, 208, 0.6);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        white-space: nowrap;
+      }
+      .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 999px;
+        background: #16a34a;
+        box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.3);
+      }
+
+      .nav-cta a.primary-btn {
+        padding: 0.4rem 0.9rem;
+        border-radius: 999px;
+        background: linear-gradient(135deg, #2563eb, #16a34a);
+        color: white;
+        font-weight: 500;
+        border: none;
+        text-decoration: none;
+        box-shadow: 0 10px 24px rgba(37, 99, 235, 0.35);
+        white-space: nowrap;
+      }
+      .nav-cta a.primary-btn:hover {
+        filter: brightness(1.06);
+        text-decoration: none;
+      }
+
+      main {
+        flex: 1;
+      }
+
+      section {
+        padding: 3.5rem 1.3rem;
+      }
+
+      .container {
+        max-width: var(--max-width);
+        margin: 0 auto;
+      }
+
+      /* Hero */
+      .hero {
+        padding-top: 3.1rem;
+        padding-bottom: 3rem;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.6fr);
+        gap: 3rem;
+        align-items: center;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.8rem;
+        color: var(--muted);
+        padding: 0.35rem 0.75rem;
+        border-radius: 999px;
+        border: 1px solid #d1d5db;
+        background: #ffffff;
+        margin-bottom: 1.25rem;
+      }
+
+      .badge span.label {
+        padding: 0.08rem 0.45rem;
+        border-radius: 999px;
+        background: rgba(37, 99, 235, 0.08);
+        color: #1d4ed8;
+        font-size: 0.75rem;
+        font-weight: 500;
+      }
+
+      .hero h1 {
+        font-size: clamp(2.1rem, 3vw, 2.7rem);
+        line-height: 1.18;
+        margin-bottom: 1rem;
+        color: #0f172a;
+      }
+
+      .hero h1 span.highlight {
+        background: linear-gradient(120deg, #2563eb, #6366f1, #16a34a);
+        -webkit-background-clip: text;
+        color: transparent;
+      }
+
+      .hero-subtitle {
+        font-size: 1.02rem;
+        color: var(--muted);
+        max-width: 640px;
+        margin-bottom: 1.7rem;
+      }
+
+      .hero-metrics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.4rem;
+        margin-bottom: 2rem;
+      }
+
+      .metric {
+        min-width: 120px;
+      }
+
+      .metric span.value {
+        display: block;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #1f2937;
+      }
+
+      .metric span.label {
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .btn-primary {
+        padding: 0.8rem 1.4rem;
+        border-radius: 999px;
+        border: none;
+        background: linear-gradient(135deg, #2563eb, #16a34a);
+        color: white;
+        font-weight: 500;
+        font-size: 0.95rem;
+        cursor: pointer;
+        box-shadow: 0 16px 36px rgba(37, 99, 235, 0.45);
+      }
+
+      .btn-ghost {
+        padding: 0.8rem 1.2rem;
+        border-radius: 999px;
+        border: 1px solid #d1d5db;
+        background: #ffffff;
+        color: var(--text);
+        font-size: 0.9rem;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+      }
+
+      .btn-icon {
+        font-size: 1rem;
+      }
+
+      .hero-right {
+        position: relative;
+      }
+
+      .card {
+        border-radius: 1.25rem;
+        border: 1px solid #e5e7eb;
+        background: radial-gradient(
+            circle at top left,
+            rgba(37, 99, 235, 0.08),
+            transparent 55%
+          ),
+          var(--card-bg);
+        padding: 1.4rem 1.5rem;
+        box-shadow: 0 12px 30px rgba(148, 163, 184, 0.35);
+      }
+
+      .profile-header {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+        margin-bottom: 1.1rem;
+      }
+
+      .avatar {
+        width: 54px;
+        height: 54px;
+        border-radius: 16px;
+        background: linear-gradient(135deg, #dbeafe, #eff6ff);
+        border: 1px solid #bfdbfe;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #1d4ed8;
+      }
+
+      .profile-header h2 {
+        font-size: 1.15rem;
+        margin-bottom: 0.15rem;
+        color: #111827;
+      }
+
+      .profile-header p {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      .chip-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin-bottom: 1.1rem;
+      }
+
+      .chip {
+        font-size: 0.72rem;
+        padding: 0.22rem 0.55rem;
+        border-radius: 999px;
+        border: 1px solid #e5e7eb;
+        color: var(--muted);
+        background: #f9fafb;
+      }
+
+      .chip.pill {
+        border-color: rgba(22, 163, 74, 0.5);
+        color: #166534;
+        background: #dcfce7;
+      }
+
+      .keypoints {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.8rem;
+        font-size: 0.82rem;
+        margin-bottom: 1.1rem;
+      }
+
+      .keypoints div {
+        padding: 0.55rem 0.6rem;
+        border-radius: 0.7rem;
+        background: #f9fafb;
+        border: 1px solid #e5e7eb;
+      }
+
+      .keypoints span.label {
+        display: block;
+        color: var(--muted);
+        font-size: 0.72rem;
+        margin-bottom: 0.2rem;
+      }
+
+      .keypoints span.value {
+        font-weight: 500;
+        font-size: 0.84rem;
+        color: #111827;
+      }
+
+      .contact-list {
+        font-size: 0.8rem;
+        color: var(--muted);
+        border-top: 1px dashed #e5e7eb;
+        padding-top: 0.8rem;
+        margin-top: 0.1rem;
+      }
+
+      .contact-list div {
+        margin-bottom: 0.25rem;
+      }
+
+      .pill-link {
+        font-size: 0.8rem;
+        margin-top: 0.45rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        padding: 0.24rem 0.6rem;
+        border-radius: 999px;
+        border: 1px solid rgba(37, 99, 235, 0.4);
+        background: rgba(219, 234, 254, 0.8);
+        color: #1d4ed8;
+        text-decoration: none;
+      }
+
+      /* Section headers */
+      .section-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        margin-bottom: 1.75rem;
+        gap: 1rem;
+      }
+
+      .section-title {
+        font-size: 1.15rem;
+        font-weight: 600;
+        color: #111827;
+      }
+
+      .section-tagline {
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      /* Experience */
+      .grid-2 {
+        display: grid;
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.3fr);
+        gap: 2.5rem;
+      }
+
+      .timeline {
+        border-left: 1px solid #d4d4d8;
+        padding-left: 1.5rem;
+        position: relative;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: -4px;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: linear-gradient(to bottom, #2563eb, transparent);
+      }
+
+      .role {
+        position: relative;
+        margin-bottom: 1.7rem;
+        padding-bottom: 1.4rem;
+        border-bottom: 1px dashed #e5e7eb;
+      }
+
+      .role:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .role-dot {
+        position: absolute;
+        left: -1.85rem;
+        top: 0.3rem;
+        width: 11px;
+        height: 11px;
+        border-radius: 999px;
+        background: #2563eb;
+        box-shadow: 0 0 0 4px rgba(191, 219, 254, 0.9);
+      }
+
+      .role-header {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 0.2rem;
+      }
+
+      .role-title {
+        font-weight: 500;
+        font-size: 0.98rem;
+        color: #111827;
+      }
+
+      .role-period {
+        font-size: 0.8rem;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+
+      .role-meta {
+        font-size: 0.82rem;
+        color: var(--muted);
+        margin-bottom: 0.5rem;
+      }
+
+      .role-highlights {
+        list-style: none;
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+
+      .role-highlights li {
+        margin-bottom: 0.4rem;
+        padding-left: 1rem;
+        position: relative;
+      }
+
+      .role-highlights li::before {
+        content: "•";
+        position: absolute;
+        left: 0;
+        color: #2563eb;
+      }
+
+      .tag-cloud {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        font-size: 0.78rem;
+        margin-bottom: 1.4rem;
+      }
+
+      .tag {
+        padding: 0.2rem 0.55rem;
+        border-radius: 999px;
+        background: #e5edff;
+        border: 1px solid #bfdbfe;
+        color: #1d4ed8;
+      }
+
+      .tag.alt {
+        background: #dcfce7;
+        border-color: #a7f3d0;
+        color: #166534;
+      }
+
+      /* Competencies & Skills */
+      .card-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.4rem;
+      }
+
+      .card-compact {
+        background: #ffffff;
+        border-radius: 1rem;
+        border: 1px solid #e5e7eb;
+        padding: 1.1rem 1.1rem 1rem;
+        font-size: 0.85rem;
+        box-shadow: 0 6px 14px rgba(148, 163, 184, 0.25);
+      }
+
+      .card-compact h3 {
+        font-size: 0.9rem;
+        margin-bottom: 0.3rem;
+        color: #111827;
+      }
+
+      .card-compact p {
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-bottom: 0.55rem;
+      }
+
+      .pill-list {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        padding-top: 0.2rem;
+      }
+
+      .pill-list li {
+        font-size: 0.78rem;
+        padding: 0.22rem 0.55rem;
+        border-radius: 999px;
+        border: 1px solid #e5e7eb;
+        background: #f9fafb;
+        color: #374151;
+      }
+
+      /* Education */
+      .edu-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.2rem;
+        font-size: 0.86rem;
+      }
+
+      .edu-item {
+        background: #ffffff;
+        border-radius: 0.9rem;
+        border: 1px solid #e5e7eb;
+        padding: 0.9rem 1rem;
+        box-shadow: 0 5px 12px rgba(148, 163, 184, 0.2);
+      }
+
+      .edu-item h3 {
+        font-size: 0.9rem;
+        margin-bottom: 0.2rem;
+        color: #111827;
+      }
+
+      .edu-meta {
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      /* Contact */
+      .contact-card {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+        gap: 2rem;
+        align-items: center;
+        background: radial-gradient(
+            circle at top left,
+            rgba(37, 99, 235, 0.12),
+            transparent 55%
+          ),
+          #ffffff;
+        border-radius: 1.4rem;
+        border: 1px solid #dbeafe;
+        padding: 1.8rem 1.6rem;
+        box-shadow: 0 14px 32px rgba(148, 163, 184, 0.35);
+      }
+
+      .contact-card h2 {
+        font-size: 1.25rem;
+        margin-bottom: 0.4rem;
+        color: #111827;
+      }
+
+      .contact-card p {
+        font-size: 0.9rem;
+        color: var(--muted);
+        margin-bottom: 0.9rem;
+      }
+
+      .contact-chip-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+        font-size: 0.8rem;
+      }
+
+      .contact-chip {
+        padding: 0.3rem 0.7rem;
+        border-radius: 999px;
+        border: 1px solid #e5e7eb;
+        background: #f9fafb;
+        color: #374151;
+      }
+
+      .contact-details {
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+
+      .contact-details div {
+        margin-bottom: 0.4rem;
+      }
+
+      footer {
+        border-top: 1px solid #e5e7eb;
+        padding: 1.4rem 1.3rem 1.8rem;
+        background: #ffffff;
+      }
+
+      .footer-inner {
+        max-width: var(--max-width);
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 1rem;
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+
+      .footer-inner a {
+        color: var(--muted);
+      }
+
+      /* Responsive */
+      @media (max-width: 960px) {
+        .hero-grid,
+        .grid-2,
+        .card-grid,
+        .contact-card,
+        .edu-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .hero {
+          padding-top: 2.2rem;
+        }
+        .hero-grid {
+          gap: 2.2rem;
+        }
+        .nav {
+          padding: 0.75rem 1rem;
+        }
+        .nav-links {
+          display: none;
+        }
+      }
+
+      @media (max-width: 640px) {
+        section {
+          padding-inline: 1rem;
+        }
+        .hero-metrics {
+          gap: 1rem;
+        }
+        .card {
+          padding: 1.1rem 1.1rem;
+        }
+        .contact-card {
+          padding: 1.4rem 1.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header>
+        <nav class="nav">
+          <div class="nav-left">
+            <div class="logo-circle">TM</div>
+            <div class="nav-title">
+              <span>M. Tulasiramchand</span>
+              <span>Engineering Manager · Cloud Architect</span>
+            </div>
+          </div>
+          <div class="nav-links">
+            <a href="#experience">Experience</a>
+            <a href="#competencies">Competencies</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="nav-cta">
+            <span class="availability"
+              ><span class="dot"></span>Open to leadership roles</span
+            >
+            <a class="primary-btn" href="#contact">Schedule a discussion</a>
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <!-- HERO -->
+        <section class="hero" id="top">
+          <div class="container hero-grid">
+            <div>
+              <div class="badge">
+                <span class="label">IT Transformation Leadership</span>
+                <span>Engineering Manager · Cloud Architect</span>
+              </div>
+              <h1>
+                Driving
+                <span class="highlight">enterprise transformation</span> through
+                cloud, AI and vendor strategy.
+              </h1>
+              <p class="hero-subtitle">
+                Results-driven IT Transformation Leader with 17+ years of
+                experience in enterprise digital transformation, vendor strategy
+                optimization and AI-driven process automation across global,
+                multinational environments.
+              </p>
+
+              <div class="hero-metrics">
+                <div class="metric">
+                  <span class="value">17+ yrs</span>
+                  <span class="label">IT leadership & delivery</span>
+                </div>
+                <div class="metric">
+                  <span class="value">35%+</span>
+                  <span class="label">Operational efficiency uplift</span>
+                </div>
+                <div class="metric">
+                  <span class="value">40%+</span>
+                  <span class="label">Manual effort reduction via AI</span>
+                </div>
+              </div>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn-primary"
+                  >Discuss leadership opportunity</a
+                >
+                <a
+                  href="https://www.linkedin.com/in/tulasiramchand-mendu"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-ghost"
+                >
+                  <span class="btn-icon">↗</span> View LinkedIn
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-right">
+              <div class="card">
+                <div class="profile-header">
+                  <div class="avatar">TM</div>
+                  <div>
+                    <h2>M. Tulasiramchand</h2>
+                    <p>Engineering Manager / Cloud Architect · Hyderabad, IN</p>
+                  </div>
+                </div>
+
+                <div class="chip-row">
+                  <span class="chip pill"
+                    >Open to Head of Engineering, Director, VP Engineering
+                    roles</span
+                  >
+                  <span class="chip">IT Transformation</span>
+                  <span class="chip">Cloud & DevOps</span>
+                  <span class="chip">AI-driven Automation</span>
+                </div>
+
+                <div class="keypoints">
+                  <div>
+                    <span class="label">Recent engagement</span>
+                    <span class="value"
+                      >Consultant · Maruti Suzuki India Ltd</span
+                    >
+                  </div>
+                  <div>
+                    <span class="label">Enterprise stack</span>
+                    <span class="value">AWS · Azure · Kubernetes · Kafka</span>
+                  </div>
+                  <div>
+                    <span class="label">Leadership domains</span>
+                    <span class="value">IT strategy · Vendor governance</span>
+                  </div>
+                  <div>
+                    <span class="label">AI/ML portfolio</span>
+                    <span class="value"
+                      ><a
+                        href="https://portfolios.talentsprint.com/AIML/2201505"
+                        target="_blank"
+                        rel="noopener"
+                        >View selected work ↗</a
+                      ></span
+                    >
+                  </div>
+                </div>
+
+                <div class="contact-list">
+                  <div>
+                    Email:
+                    <a href="mailto:mr.ramchand@gmail.com"
+                      >mr.ramchand@gmail.com</a
+                    >
+                  </div>
+                  <div>
+                    Mobile: <a href="tel:+918971446287">+91 89714 46287</a>
+                  </div>
+                  <div>
+                    LinkedIn:
+                    <a
+                      href="https://www.linkedin.com/in/tulasiramchand-mendu"
+                      target="_blank"
+                      rel="noopener"
+                      >/tulasiramchand-mendu</a
+                    >
+                  </div>
+                  <a
+                    class="pill-link"
+                    href="mailto:mr.ramchand@gmail.com?subject=Leadership%20Opportunity%20Discussion"
+                  >
+                    ✦ Invite for leadership discussion
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-title">Leadership experience</div>
+                <div class="section-tagline">
+                  End-to-end ownership across transformation, architecture and
+                  delivery.
+                </div>
+              </div>
+            </div>
+
+            <div class="grid-2">
+              <div class="timeline">
+                <article class="role">
+                  <div class="role-dot"></div>
+                  <div class="role-header">
+                    <div class="role-title">
+                      Engineering Manager (Consultant)
+                    </div>
+                    <div class="role-period">Aug 2023 – Present</div>
+                  </div>
+                  <div class="role-meta">
+                    Maruti Suzuki India Limited · Fleet Management IT
+                    Transformation
+                  </div>
+                  <ul class="role-highlights">
+                    <li>
+                      Spearheading IT transformation for fleet management
+                      systems, managing a multi-vendor ecosystem and driving
+                      consolidation to improve operational efficiency by 35%.
+                    </li>
+                    <li>
+                      Defining and governing vendor strategy, selection and
+                      partnerships, providing C-level insights on vendor
+                      landscape and risk mitigation.
+                    </li>
+                    <li>
+                      Acting as primary liaison between business stakeholders,
+                      IT teams and external vendors, working directly with CIO
+                      and executive leadership.
+                    </li>
+                    <li>
+                      Redesigning IT and business processes and implementing AI
+                      and automation that reduced manual effort by over 40%.
+                    </li>
+                    <li>
+                      Architecting end-to-end cloud infrastructure on AWS and
+                      Azure with microservices and DevOps automation (CI/CD,
+                      Kubernetes, Docker, Kafka).
+                    </li>
+                  </ul>
+                </article>
+
+                <article class="role">
+                  <div class="role-dot"></div>
+                  <div class="role-header">
+                    <div class="role-title">
+                      Technical Manager · Lead Architect
+                    </div>
+                    <div class="role-period">Aug 2013 – Jun 2023</div>
+                  </div>
+                  <div class="role-meta">
+                    Avaya · Client Servicing & Fulfilment Domains
+                  </div>
+                  <ul class="role-highlights">
+                    <li>
+                      Led large-scale IT transformation from legacy to
+                      cloud-based solutions while owning architecture,
+                      scalability and performance across enterprise portfolios.
+                    </li>
+                    <li>
+                      Managed vendor relationships and technology partnerships,
+                      implementing process improvements that accelerated
+                      delivery and reduced time-to-market by 30%.
+                    </li>
+                    <li>
+                      Established governance frameworks for technology adoption
+                      and vendor management aligned with enterprise architecture
+                      standards.
+                    </li>
+                    <li>
+                      Partnered with engineering directors and product leaders
+                      to streamline processes and manage OKRs across multiple
+                      initiatives.
+                    </li>
+                    <li>
+                      Led development of Avaya Conversational AI solutions
+                      (Python, Kaldi) and automation platforms including
+                      ProVision and GS Tools.
+                    </li>
+                  </ul>
+                </article>
+
+                <article class="role">
+                  <div class="role-dot"></div>
+                  <div class="role-header">
+                    <div class="role-title">Technical Lead</div>
+                    <div class="role-period">Jan 2007 – Jul 2013</div>
+                  </div>
+                  <div class="role-meta">Imagination Technologies</div>
+                  <ul class="role-highlights">
+                    <li>
+                      Led VoIP integration projects across complete design,
+                      deployment and release lifecycle.
+                    </li>
+                    <li>
+                      Directed RCS client development for Windows 8 and Android
+                      platforms, leading cross-platform engineering teams.
+                    </li>
+                    <li>
+                      Managed technical transitions across Windows Mobile,
+                      Symbian and Linux platforms for communication solutions.
+                    </li>
+                  </ul>
+                </article>
+              </div>
+
+              <aside>
+                <div class="section-tagline" style="margin-bottom: 0.7rem">
+                  Focus areas
+                </div>
+                <div class="tag-cloud">
+                  <span class="tag">IT Strategy & Roadmapping</span>
+                  <span class="tag">Enterprise Architecture</span>
+                  <span class="tag">Cloud Transformation</span>
+                  <span class="tag alt">Vendor Strategy & Governance</span>
+                  <span class="tag alt">AI/ML Integration</span>
+                  <span class="tag">Agile Delivery</span>
+                  <span class="tag alt"
+                    >Stakeholder & Executive Engagement</span
+                  >
+                  <span class="tag">Process Automation</span>
+                  <span class="tag">Risk Mitigation</span>
+                  <span class="tag">Change Management</span>
+                </div>
+
+                <div class="card-compact" style="margin-top: 1.4rem">
+                  <h3>Leadership value proposition</h3>
+                  <p>
+                    Partnering with CIOs and business leaders to define and
+                    execute transformation roadmaps that balance innovation,
+                    risk and measurable outcomes.
+                  </p>
+                  <ul class="pill-list">
+                    <li>Operating at C-level & VP-level stakeholder forums</li>
+                    <li>Scaling teams and platforms across geographies</li>
+                    <li>Embedding governance without slowing delivery</li>
+                    <li>Aligning technology investments to business OKRs</li>
+                  </ul>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- COMPETENCIES & SKILLS -->
+        <section id="competencies">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-title">Core competencies & skills</div>
+                <div class="section-tagline">
+                  Blending strategic leadership with hands-on engineering depth.
+                </div>
+              </div>
+            </div>
+
+            <div class="card-grid">
+              <div class="card-compact">
+                <h3>IT Transformation & Change</h3>
+                <p>
+                  Driving end-to-end digital and cloud transformation while
+                  managing organizational and process change.
+                </p>
+                <ul class="pill-list">
+                  <li>IT Strategy</li>
+                  <li>Enterprise Architecture</li>
+                  <li>Process Automation</li>
+                  <li>AI Adoption</li>
+                  <li>Agile Delivery</li>
+                  <li>Cross-functional Leadership</li>
+                  <li>Change Management</li>
+                  <li>Risk Mitigation</li>
+                </ul>
+              </div>
+
+              <div class="card-compact">
+                <h3>Cloud, DevOps & Platforms</h3>
+                <p>
+                  Designing and scaling cloud-native architectures with robust
+                  CI/CD and platform governance.
+                </p>
+                <ul class="pill-list">
+                  <li>AWS</li>
+                  <li>Azure</li>
+                  <li>Microservices</li>
+                  <li>Kubernetes · Docker</li>
+                  <li>CI/CD Pipelines</li>
+                  <li>Kafka</li>
+                  <li>MongoDB · DynamoDB · MSSQL</li>
+                </ul>
+              </div>
+
+              <div class="card-compact">
+                <h3>Leadership & Stakeholders</h3>
+                <p>
+                  Aligning engineering, business and vendors around shared
+                  outcomes and transparent governance.
+                </p>
+                <ul class="pill-list">
+                  <li>Project & Program Management</li>
+                  <li>Vendor Strategy & Governance</li>
+                  <li>Executive Influence & Negotiation</li>
+                  <li>Stakeholder Engagement</li>
+                  <li>OKR Management</li>
+                  <li>Strategic Thinking</li>
+                  <li>Creative Problem Solving</li>
+                  <li>Heartful Communication</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <div class="section-title">Education & certifications</div>
+                <div class="section-tagline">
+                  Continuous learning across AI/ML, cloud and engineering
+                  leadership.
+                </div>
+              </div>
+            </div>
+
+            <div class="edu-grid">
+              <div class="edu-item">
+                <h3>PGP in AI/ML</h3>
+                <div class="edu-meta">
+                  International Institute of Information Technology, Hyderabad
+                </div>
+              </div>
+              <div class="edu-item">
+                <h3>PG Certificate in Cloud Computing</h3>
+                <div class="edu-meta">
+                  California Institute of Technology (via Simplilearn)
+                </div>
+              </div>
+              <div class="edu-item">
+                <h3>M.Tech – Digital Systems & Computer Electronics</h3>
+                <div class="edu-meta">
+                  Jawaharlal Nehru Technological University, Hyderabad
+                </div>
+              </div>
+              <div class="edu-item">
+                <h3>B.Tech – Computer Science & Information Technology</h3>
+                <div class="edu-meta">
+                  Jawaharlal Nehru Technological University, Hyderabad
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+          <div class="container">
+            <div class="contact-card">
+              <div>
+                <h2>Open to senior leadership roles</h2>
+                <p>
+                  Actively exploring opportunities as Head of Engineering,
+                  Director/VP of Engineering or equivalent leadership roles in
+                  organizations committed to strategic, long-term technology
+                  transformation.
+                </p>
+                <div class="contact-chip-row">
+                  <span class="contact-chip"
+                    >Hybrid or remote-friendly roles</span
+                  >
+                  <span class="contact-chip"
+                    >Global, multinational environments</span
+                  >
+                  <span class="contact-chip"
+                    >Transformation & platform mandates</span
+                  >
+                </div>
+                <a
+                  href="mailto:mr.ramchand@gmail.com?subject=Leadership%20Opportunity%20Discussion"
+                  class="btn-primary"
+                >
+                  Share a leadership opportunity
+                </a>
+              </div>
+              <div class="contact-details">
+                <div>
+                  <strong>Email:</strong>
+                  <a href="mailto:mr.ramchand@gmail.com"
+                    >mr.ramchand@gmail.com</a
+                  >
+                </div>
+                <div>
+                  <strong>Mobile:</strong>
+                  <a href="tel:+918971446287">+91 89714 46287</a>
+                </div>
+                <div><strong>Location:</strong> Hyderabad, India</div>
+                <div>
+                  <strong>LinkedIn:</strong>
+                  <a
+                    href="https://www.linkedin.com/in/tulasiramchand-mendu"
+                    target="_blank"
+                    rel="noopener"
+                    >linkedin.com/in/tulasiramchand-mendu</a
+                  >
+                </div>
+                <div>
+                  <strong>AI/ML Portfolio:</strong>
+                  <a
+                    href="https://portfolios.talentsprint.com/AIML/2201505"
+                    target="_blank"
+                    rel="noopener"
+                    >View portfolio</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="footer-inner">
+          <span
+            >© <span id="year"></span> M. Tulasiramchand. All rights
+            reserved.</span
+          >
+          <span
+            >Available for strategic leadership discussions and advisory
+            engagements.</span
+          >
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
